@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+      Bengal      1.000     0.882     0.938        34
+  Maine Coon      0.833     1.000     0.909        30
+     Persian      1.000     0.938     0.968        32
+     Siamese      1.000     1.000     1.000        31
+      Sphynx      1.000     1.000     1.000        33
+
+    accuracy                          0.963       160
+   macro avg      0.967     0.964     0.963       160
+weighted avg      0.969     0.963     0.963       160

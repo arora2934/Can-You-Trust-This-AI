@@ -1,0 +1,10 @@
+{
+    "validation_samples": 160,
+    "correct_predictions": 154,
+    "wrong_predictions": 6,
+    "validation_accuracy": 0.9625,
+    "average_confidence_correct": 0.9080536961555481,
+    "average_confidence_wrong": 0.7136278748512268,
+    "highest_confidence_wrong": 0.9182907342910767,
+    "expected_calibration_error": 0.06173728089779616
+}
